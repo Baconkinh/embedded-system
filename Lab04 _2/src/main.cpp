@@ -3,7 +3,8 @@
 uint8_t minutes = 0;
 uint8_t sec = 0;
 hw_timer_t *timer0;
- 
+int mun=0;
+
 bool flagTimer = false;
  
  
@@ -32,11 +33,25 @@ void setup() {
 void loop() {
     if(flagTimer== true){
       flagTimer = false;
-        sec++;
+        if (mun==1)
+        {
+          Serial.printf("%02d:%02d\r\n", minutes, sec);
+           sec++;
+        }
+           else if (mun==2)
+           {
+            /* code */
+           }
+           
+       
       if(sec >= 60){
-      minutes++;
-      sec = 0;
+          minutes++;
+          sec = 0; // เพิ่มบรรทัดนี้เพื่อรีเซ็ตวินาที
       }
-      Serial.printf("%02d:%02d\n", minutes, sec);
+      
+    }
+    if(Serial.available()>0){
+      char ch=Serial.read();
+      mun=ch-'0';
     }
 }
