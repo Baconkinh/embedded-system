@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {
   "version": 1,
   "author": "Baconkinh",
@@ -64,4 +65,72 @@
     [ "btn1:2.l", "esp:GND.1", "black", [ "h0", "v19.4" ] ]
   ],
   "dependencies": {}
+=======
+{
+  "version": 1,
+  "author": "Baconkinh",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 192, "left": 264.04, "attrs": {} },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 99.95,
+      "left": 288,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 71.15,
+      "left": 288,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": 128.75,
+      "left": 288,
+      "attrs": { "value": "330" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 226.8,
+      "left": 416.6,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": 226.8,
+      "left": 483.8,
+      "attrs": { "color": "green" }
+    },
+    { "type": "wokwi-led", "id": "led3", "top": 226.8, "left": 551, "attrs": { "color": "blue" } },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 294.2,
+      "left": 163.2,
+      "attrs": { "color": "white", "xray": "1" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "led3:A", "esp:17", "blue", [ "v0" ] ],
+    [ "led2:A", "esp:16", "green", [ "v57.6", "h-144" ] ],
+    [ "led1:A", "esp:2", "red", [ "v0" ] ],
+    [ "r3:2", "led1:C", "red", [ "v0", "h37.2", "v134.4" ] ],
+    [ "led2:C", "r1:2", "green", [ "v0", "h-38", "v-163.2" ] ],
+    [ "led3:C", "r2:2", "blue", [ "v0", "h-28.4", "v-182.4" ] ],
+    [ "esp:GND.1", "r3:1", "black", [ "h-19.05", "v-211.2" ] ],
+    [ "r1:1", "esp:GND.1", "black", [ "v0", "h-38.4", "v240" ] ],
+    [ "r2:1", "esp:GND.1", "black", [ "v0", "h-38.4", "v268.8" ] ],
+    [ "esp:26", "btn1:1.r", "white", [ "h0" ] ],
+    [ "btn1:2.l", "esp:GND.1", "black", [ "h0", "v19.4" ] ]
+  ],
+  "dependencies": {}
+>>>>>>> 8fe15905cfeb2b75d2344040c1af113beb530ba1
 }

@@ -1,4 +1,10 @@
+<<<<<<< HEAD
 [wokwi]
 version = 1
 firmware = '.pio\build\esp32dev\firmware.bin'
+=======
+[wokwi]
+version = 1
+firmware = '.pio\build\esp32dev\firmware.bin'
+>>>>>>> 8fe15905cfeb2b75d2344040c1af113beb530ba1
 elf = '.pio\build\esp32dev\firmware.elf'
